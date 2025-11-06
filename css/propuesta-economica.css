@@ -1,0 +1,286 @@
+/* ============================================================
+   Avelion Developers × IMEDISA
+   Hoja de Estilo — Propuesta Ejecutiva Piloto Digital
+   Versión 2.0 | Nov–Dic 2025
+============================================================ */
+
+/* ===== VARIABLES ===== */
+:root {
+  --color-bg: #f7f8fa;
+  --color-text: #1b1b1b;
+  --color-accent: #ff7a00;
+  --color-accent-dark: #d66300;
+  --color-muted: #6b6b6b;
+  --color-line: #ddd;
+  --font-main: "Montserrat", sans-serif;
+}
+
+/* ===== RESETEO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* ===== HERO ===== */
+#hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(
+      rgba(20, 20, 20, 0.75),
+      rgba(20, 20, 20, 0.75)
+    ),
+    url("../images/bg-industrial.jpg") center/cover no-repeat;
+  padding: 4rem 2rem;
+}
+
+.hero-content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-content .subtitle {
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 2rem auto;
+  color: #f0f0f0;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--color-accent-dark);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
+}
+
+.btn-secondary:hover {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* ===== SECCIONES ===== */
+.section {
+  padding: 4rem 1.5rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== TITULOS ===== */
+h2 {
+  font-size: 1.5rem;
+  margin: 2.5rem 0 1rem;
+  color: var(--color-accent-dark);
+  border-left: 6px solid var(--color-accent);
+  padding-left: 0.75rem;
+}
+
+p,
+ul,
+li {
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+ul {
+  list-style-type: "— ";
+  margin-left: 1.5rem;
+}
+
+/* ===== TABLAS ===== */
+.table-responsive {
+  overflow-x: auto;
+  margin: 2rem 0;
+}
+
+.tabla-proyecto {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  font-size: 0.95rem;
+}
+
+.tabla-proyecto th {
+  background: var(--color-accent);
+  color: #fff;
+  text-align: left;
+  padding: 0.8rem;
+}
+
+.tabla-proyecto td {
+  padding: 0.8rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.tabla-proyecto tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.tabla-proyecto ul {
+  list-style-type: disc;
+  margin-left: 1.2rem;
+  color: var(--color-text);
+}
+
+/* ===== BLOQUES DESTACADOS ===== */
+.highlight {
+  background: #fff6ef;
+  border-left: 6px solid var(--color-accent);
+  padding: 1rem 1.2rem;
+  margin: 2rem 0;
+  font-weight: 600;
+}
+
+blockquote.filosofia {
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: #f0f0f0;
+  font-style: italic;
+  color: var(--color-muted);
+  border-radius: 6px;
+}
+
+blockquote.filosofia span {
+  display: block;
+  margin-top: 0.8rem;
+  font-weight: 600;
+  color: var(--color-accent-dark);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* ============================================================
+   PERIODO DE PAGO — 60% / 20% / 20%
+============================================================ */
+.payment-period {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  border-left: 6px solid var(--color-accent);
+}
+
+.payment-period h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-accent-dark);
+}
+
+.payment-bar {
+  display: flex;
+  height: 28px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--color-progress-bg);
+}
+
+.payment-segment {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.payment-60 {
+  width: 60%;
+  background: var(--color-accent);
+}
+
+.payment-20 {
+  width: 20%;
+  background: var(--color-accent-dark);
+}
+
+.payment-20b {
+  width: 20%;
+  background: #333;
+}
+
+.payment-description {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.payment-description div {
+  min-width: 120px;
+  margin: 0.5rem 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .tabla-proyecto th,
+  .tabla-proyecto td {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+}

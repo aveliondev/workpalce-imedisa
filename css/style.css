@@ -1,0 +1,290 @@
+/* ============================================================
+   ESTILO GLOBAL — FASE 1 REFORZADA (Landing Page de Validación)
+   Proyecto: IMEDISA S.A. de C.V. x Avelion Developers
+============================================================ */
+
+@import url("variables.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+#hero {
+  position: relative;
+  min-height: 100vh;
+  background: url("../assets/images/hero-industrial.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--color-white);
+  padding: var(--space-lg) var(--space-sm);
+}
+
+#hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: var(--space-sm);
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.logo {
+  height: 60px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.x-symbol {
+  font-size: 2rem;
+  color: var(--color-accent);
+}
+
+.subtitle {
+  font-size: var(--font-size-lg);
+  margin: var(--space-sm) 0 var(--space-md);
+  opacity: 0.9;
+}
+
+/* ===== SECCIONES ===== */
+.section {
+  padding: var(--space-lg) var(--space-sm);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-sm);
+}
+
+/* ===== PROPUESTA ===== */
+.intro {
+  background: var(--color-white);
+  text-align: center;
+  padding: var(--space-lg) var(--space-sm);
+}
+
+.intro .lead {
+  max-width: 800px;
+  margin: 0 auto var(--space-md);
+  font-size: 1.1rem;
+}
+
+.proposal-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-top: var(--space-md);
+}
+
+.proposal-item {
+  background: var(--color-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-md);
+  transition: transform 0.3s;
+}
+.proposal-item:hover {
+  transform: translateY(-5px);
+}
+
+.proposal-item h3 {
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.quote {
+  margin: var(--space-lg) 0;
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+/* ===== CONTEXTO ===== */
+.context-grid {
+  display: grid;
+  gap: var(--space-sm);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.context-item {
+  background: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-md);
+}
+
+.context-item h3 {
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+/* ===== GUÍA ===== */
+.guide {
+  background: var(--color-bg);
+  padding: var(--space-lg) var(--space-sm);
+}
+
+.guide .lead {
+  text-align: center;
+  margin-bottom: var(--space-md);
+  font-size: 1.1rem;
+}
+
+.guide-grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-bottom: var(--space-md);
+}
+
+.guide-item {
+  background: var(--color-white);
+  padding: var(--space-md);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-soft);
+}
+
+.cta-text {
+  text-align: center;
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+}
+
+/* ===== BOTONES ===== */
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  margin: 1rem;
+  text-decoration: none;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background: #e25d00;
+}
+
+.btn-secondary {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
+.btn-secondary:hover {
+  background: #009ccc;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--color-secondary);
+  color: var(--color-white);
+  text-align: center;
+  padding: var(--space-sm);
+  font-size: 0.9rem;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+============================================================ */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  #hero {
+    padding: var(--space-md) var(--space-sm);
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+  .logo {
+    height: 45px;
+  }
+
+  .x-symbol {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    padding: var(--space-md) var(--space-sm);
+  }
+
+  .proposal-item,
+  .context-item,
+  .guide-item {
+    padding: var(--space-sm);
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .intro .lead,
+  .guide .lead {
+    font-size: 1rem;
+  }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+  html {
+    font-size: 90%;
+  }
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+  .subtitle {
+    font-size: 0.95rem;
+  }
+  .btn-primary,
+  .btn-secondary {
+    width: 90%;
+    display: block;
+  }
+}
